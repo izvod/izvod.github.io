@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aplicația Izvod · satul românesc de demult</title>
+<meta name="description" content="Izvod: aplicație gratuită, fără reclame, despre satul românesc de demult. Sărbători, povești din cărți vechi cu picturi, cusături, widgeturi și jocuri.">
+<meta property="og:title" content="Aplicația Izvod · satul românesc de demult">
+<meta property="og:description" content="Sărbători, povești, cusături, widgeturi și jocuri din satul de demult. Gratuită, fără reclame.">
+<meta property="og:image" content="https://izvod.github.io/aplicatie/poze/captura-1.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--rosu:#9B141E;--rosu2:#7a0f17;--hartie:#F6EEDC;--aur:#F1C35C;--ink:#2a1d18}
+*{box-sizing:border-box;margin:0;padding:0}html,body{overflow-x:hidden}
+body{font-family:'Source Sans 3',sans-serif;background:var(--hartie);color:var(--ink);line-height:1.55}
+a{color:var(--rosu)}
+nav{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;padding:12px;background:var(--rosu2);font-weight:600}
+nav a{color:var(--hartie);text-decoration:none;font-size:15px}
+header{background:linear-gradient(120deg,#b01a24,#8a121b 55%,#5e0c12);color:var(--hartie);text-align:center;padding:60px 20px 70px}
+.m{width:70px;height:70px;margin:0 auto 14px}.m svg{width:100%;height:100%}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(56px,11vw,110px);line-height:.9}
+.sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(24px,4vw,36px);color:var(--aur);margin-top:6px}
+.lead{max-width:640px;margin:22px auto 0;font-size:19px}
+.play{display:inline-block;margin-top:28px;background:var(--hartie);color:var(--rosu);font-weight:700;font-size:20px;padding:14px 30px;border-radius:40px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.mici{margin-top:12px;font-size:15px;opacity:.9}
+section{max-width:1100px;margin:0 auto;padding:60px 20px}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(34px,5vw,48px);color:var(--rosu);text-align:center;margin-bottom:10px}
+.intro{text-align:center;max-width:680px;margin:0 auto 34px;font-size:18px}
+.rand{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px}
+.rand img{height:min(560px,70vh);max-width:85vw;object-fit:contain;border-radius:18px;scroll-snap-align:center;box-shadow:0 12px 30px rgba(0,0,0,.18);cursor:zoom-in}
+.grila{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:#fffaf0;border:2px dashed #d9a3a6;border-radius:18px;padding:22px}
+.card h3{font-family:'Cormorant Garamond',serif;font-size:27px;color:var(--rosu);margin-bottom:6px}
+.picturi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.picturi img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;cursor:zoom-in}
+.nota{font-size:14px;text-align:center;margin-top:12px;opacity:.75}
+.rosu{background:var(--rosu);color:var(--hartie)}
+.rosu h2{color:var(--hartie)}
+footer{text-align:center;padding:30px 20px 50px;font-size:15px}
+#mare{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:9;cursor:zoom-out}
+#mare img{max-width:96vw;max-height:94vh;border-radius:8px}
+</style>
+</head>
+<body>
+<nav><a href="#capturi">Cum arată</a><a href="#ce-gasesti">Ce găsești</a><a href="#picturi">Picturi</a><a href="/sat/">Satul</a><a href="/colorat/">De colorat</a></nav>
+<header>
+  <div class="m" data-m="3"></div>
+  <h1>Izvod</h1>
+  <div class="sub">satul românesc de demult, în telefonul tău</div>
+  <p class="lead">Sărbătoarea fiecărei zile, povești din cărți vechi, cusături, case, meserii și ființele din basme. Toate cu sursa scrisă, cu poze vechi și picturi noi.</p>
+  <a class="play" href="https://play.google.com/store/apps/details?id=ro.izvod.app">Descarcă din Google Play</a>
+  <div class="mici">Gratuită · fără reclame · română, engleză, franceză</div>
+</header>
+
+<section id="capturi">
+  <h2>Cum arată</h2>
+  <p class="intro">Trage stânga-dreapta. Apasă pe o captură ca s-o vezi mare.</p>
+  <div class="rand">
+    <img src="poze/captura-1.webp" alt="Sărbătoarea zilei" loading="lazy">
+    <img src="poze/captura-2.webp" alt="Fișă cu poze din cărți vechi" loading="lazy">
+    <img src="poze/captura-3.webp" alt="Pictură pe tot ecranul" loading="lazy">
+    <img src="poze/captura-4.webp" alt="Găsește diferențele" loading="lazy">
+    <img src="poze/captura-5.webp" alt="Cusături și straie vechi" loading="lazy">
+    <img src="poze/captura-6.webp" alt="Ceasuri cusute" loading="lazy">
+    <img src="poze/captura-7.webp" alt="Widgeturi" loading="lazy">
+    <img src="poze/captura-8.webp" alt="Jocuri" loading="lazy">
+  </div>
+</section>
+
+<section id="ce-gasesti">
+  <h2>Ce găsești în aplicație</h2>
+  <p class="intro">Peste o mie cinci sute de fișe, scrise din cărțile etnografilor și din mărturiile bătrânilor.</p>
+  <div class="grila">
+    <div class="card"><h3>Calendarul satului</h3><p>Sărbătoarea fiecărei zile, cu obiceiurile ei: ce se făcea, ce nu era voie, ce se mânca. Lunile cu numele lor vechi.</p></div>
+    <div class="card"><h3>Povești și mitologie</h3><p>Ielele, strigoii, ursitoarele, căpcăunii, uriașii, calul năzdrăvan. Legende culese din sate, cu sursa la fiecare.</p></div>
+    <div class="card"><h3>Cusături și straie</h3><p>Ia, izvoadele și semnele cusute, portul din fiecare zonă. Planșe din albume vechi.</p></div>
+    <div class="card"><h3>Case, meserii, bucate</h3><p>Gospodăria, morile, stânele, meșteșugurile și bucatele de odinioară, din toată țara.</p></div>
+    <div class="card"><h3>Lăcașuri vechi</h3><p>Biserici de lemn, mănăstiri și schituri vechi, cu povestea lor și locul unde le găsești.</p></div>
+    <div class="card"><h3>Jocuri</h3><p>Găsește diferențele cu sute de planșe pictate, gospodăria cu animale, hora, roata literelor și quiz din fișe.</p></div>
+    <div class="card"><h3>Widgeturi și fundaluri</h3><p>Ceasuri cusute, sărbătoarea zilei, vremea din sat, numărătoare inversă și fundaluri pictate pentru ecran.</p></div>
+    <div class="card"><h3>Cinci teme</h3><p>Ia, Satul, Vatra, Constelație și Steluțe: aceeași aplicație, îmbrăcată în cinci feluri.</p></div>
+  </div>
+</section>
+
+<section id="picturi" class="rosu" style="max-width:none">
+  <div style="max-width:1100px;margin:0 auto">
+  <h2>Picturi din fișe</h2>
+  <p class="intro">Aproape fiecare fișă are o pictură nouă, pe lângă pozele și desenele vechi.</p>
+  <div class="picturi">
+    <img src="poze/l_neamuri-2.webp" alt="Uriașii" loading="lazy">
+    <img src="poze/h_sanziene-3.webp" alt="Sânzienele" loading="lazy">
+    <img src="poze/h_rusalii-3.webp" alt="Rusaliile" loading="lazy">
+    <img src="poze/n_cuc-3.webp" alt="Cucul" loading="lazy">
+    <img src="poze/m_lemn-3.webp" alt="Cioplitorul de porți" loading="lazy">
+    <img src="poze/h_zilelemosilor-1.webp" alt="Zilele moșilor" loading="lazy">
+  </div>
+  <p class="nota" style="color:var(--hartie)">Picturile sunt ilustrații făcute pentru Izvod, nu documente de epocă.</p>
+  </div>
+</section>
+
+<footer>
+  <a class="play" href="https://play.google.com/store/apps/details?id=ro.izvod.app" style="background:var(--rosu);color:var(--hartie)">Descarcă Izvod</a>
+  <p style="margin-top:20px">Scrie-ne: <a href="mailto:izvodapp@gmail.com">izvodapp@gmail.com</a> · <a href="/">Politica de confidențialitate</a></p>
+</footer>
+
+<div id="mare"><img alt=""></div>
+<script>
+function motif(n,o,i){const s=10,z=(2*n+1)*s;let g='';const c=(x,y,col)=>'<g stroke="'+col+'" stroke-width="2.6" stroke-linecap="round"><line x1="'+(x-3)+'" y1="'+(y-3)+'" x2="'+(x+3)+'" y2="'+(y+3)+'"/><line x1="'+(x+3)+'" y1="'+(y-3)+'" x2="'+(x-3)+'" y2="'+(y+3)+'"/></g>';for(let y=-n;y<=n;y++)for(let x=-n;x<=n;x++){const d=Math.abs(x)+Math.abs(y);const cx=(x+n)*s+s/2,cy=(y+n)*s+s/2;if(d<=1)g+=c(cx,cy,i);else if(d<=n&&d%2===n%2)g+=c(cx,cy,o);}return '<svg viewBox="0 0 '+z+' '+z+'" xmlns="http://www.w3.org/2000/svg">'+g+'</svg>';}
+document.querySelectorAll('[data-m]').forEach(e=>e.innerHTML=motif(+e.dataset.m,'#F6EEDC','#F1C35C'));
+const mare=document.getElementById('mare');
+document.querySelectorAll('.rand img,.picturi img').forEach(i=>i.onclick=()=>{mare.firstChild.src=i.src;mare.style.display='flex'});
+mare.onclick=()=>mare.style.display='none';
+</script>
+</body>
+</html>
