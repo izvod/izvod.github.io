@@ -1,0 +1,959 @@
+{
+ "format": "izvod-articol",
+ "version": 1,
+ "articles": [
+  {
+   "id": "ms_burdujeni_masa_ajun",
+   "branch": "IARNA",
+   "state": "publicat",
+   "paid": false,
+   "emotion": "caldura",
+   "season": "iarna",
+   "date": {
+    "month": 12,
+    "day": 24
+   },
+   "ro": {
+    "title": "Făina de sub fața de masă: ajunul la Burdujeni",
+    "kicker": "Sub bucate se presăra făină, sub lăicer se puneau grăunțe, iar coliva zbura spre pod.",
+    "place": "Burdujeni, Suceava",
+    "paragraphs": [
+     "În ajunul Crăciunului și al Bobotezei, când preotul umbla cu icoana, masa fiecărui gospodar din Burdujeni era plină de mâncăruri de post: bob, prune fierte, găluște, vărzări și turte cu iulfă, numite „pelincele Domnului Hristos”. La un capăt stăteau colacii împletiți, iar cel mai rumen era al preotului. La mijloc se punea o strachină cu colivă de grâu.",
+     "Elena Costache Găinariu a notat în 1930 și ce nu se vedea la prima privire. Sub fața de masă gospodina presăra făină. După sărbători o strângea cu grijă și o amesteca în fânul din ieslea vitelor, ca să aibă noroc de ele."
+    ],
+    "sections": [
+     {
+      "title": "Pentru fete, cloști și albine",
+      "items": [
+       "Pe laiță, sub lăicerul pe care era poftit preotul să se așeze, se puneau grăunțe, „ca să steie pețitorii la fete și cloștile pe ouă”.",
+       "Preotul lua colivă cu lingura și o arunca în sus, spre deschizătura podului, ca gospodarul să aibă noroc la prins roiuri.",
+       "Copilandrii care veneau cu preotul strigau de Crăciun „onihoho”, iar de Bobotează „chiraleisa”."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "Din monografiile satelor"
+   },
+   "en": {
+    "title": "Flour under the tablecloth: Christmas Eve at Burdujeni",
+    "kicker": "Flour was sprinkled under the food, grain was hidden under the bench cover, and the colivă flew up towards the loft.",
+    "place": "Burdujeni, Suceava",
+    "paragraphs": [
+     "On the eves of Christmas and of Boboteaza, when the priest went round with the icon, every table in Burdujeni was laden with fasting dishes: broad beans, stewed plums, găluște (stuffed cabbage), vărzări (cabbage pies) and turte with iulfă (hemp seed), called “pelincele Domnului Hristos”, Christ’s swaddling clothes. At one end stood the braided colaci, the best browned being the priest’s. In the middle was a bowl of wheat colivă.",
+     "In 1930 Elena Costache Găinariu also wrote down what could not be seen at first glance. Under the tablecloth the housewife sprinkled flour. After the holidays she gathered it carefully and mixed it into the hay in the manger, so as to have luck with the cattle."
+    ],
+    "sections": [
+     {
+      "title": "For girls, broody hens and bees",
+      "items": [
+       "On the bench, under the lăicer (woven cover) where the priest was invited to sit, grain was placed, “so that suitors may stay with the girls and hens on their eggs”.",
+       "The priest took colivă with a spoon and threw it up towards the loft opening, so that the householder might be lucky at catching swarms.",
+       "The boys who came with the priest shouted “onihoho” at Christmas and “chiraleisa” at Boboteaza."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "From the village monographs"
+   },
+   "fr": {
+    "title": "La farine sous la nappe : la veille de Noël à Burdujeni",
+    "kicker": "On semait de la farine sous les plats, on cachait des grains sous la couverture du banc, et la colivă volait vers le grenier.",
+    "place": "Burdujeni, Suceava",
+    "paragraphs": [
+     "La veille de Noël et celle de Boboteaza, quand le prêtre passait avec l’icône, chaque table de Burdujeni était chargée de plats maigres : fèves, prunes cuites, găluște (chou farci), vărzări (tourtes au chou) et turte à l’iulfă (graines de chanvre), appelées « pelincele Domnului Hristos », les langes du Christ. À un bout se dressaient les colaci tressés, le mieux doré étant celui du prêtre. Au milieu, on posait une écuelle de colivă de blé.",
+     "En 1930, Elena Costache Găinariu a noté aussi ce qui ne se voyait pas au premier regard. Sous la nappe, la maîtresse de maison semait de la farine. Après les fêtes, elle la ramassait avec soin et la mêlait au foin de la mangeoire, pour avoir de la chance avec ses bêtes."
+    ],
+    "sections": [
+     {
+      "title": "Pour les filles, les couveuses et les abeilles",
+      "items": [
+       "Sur le banc, sous le lăicer (couverture tissée) où l’on invitait le prêtre à s’asseoir, on mettait des grains, « pour que les prétendants restent auprès des filles et les poules sur leurs œufs ».",
+       "Le prêtre prenait de la colivă à la cuillère et la lançait vers l’ouverture du grenier, pour que le maître de maison ait de la chance à prendre des essaims.",
+       "Les garçons qui accompagnaient le prêtre criaient « onihoho » à Noël et « chiraleisa » à Boboteaza."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "Des monographies de villages"
+   },
+   "source": "Elena Costache Găinariu, Monografia comunei Burdujeni (1930), p. 55",
+   "citations": [
+    {
+     "author": "Elena Costache Găinariu",
+     "work": "Monografia comunei Burdujeni",
+     "year": "1930",
+     "locator": "p. 55"
+    }
+   ],
+   "locality": "Burdujeni",
+   "regions": [
+    "moldova"
+   ],
+   "related": [
+    "z_ajunul",
+    "h_craciun"
+   ],
+   "level": "A",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "who": "Izvod",
+     "what": "Fișă nouă, citită din carte."
+    }
+   ]
+  },
+  {
+   "id": "ms_burdujeni_comoara_vorbeste",
+   "branch": "MITOLOGIE",
+   "state": "publicat",
+   "paid": false,
+   "emotion": "mister",
+   "ro": {
+    "title": "„Pălește-mă!”: comoara care vine singură la fereastră",
+    "kicker": "Banii ursiți cuiva ies noaptea din pământ, iau chip de animal și îl strigă pe nume.",
+    "place": "Burdujeni, Suceava",
+    "paragraphs": [
+     "Ecaterina V. Călinescu, din Burdujeni, îi povestea Elenei Costache Găinariu că unele comori sunt „nămite”, adică menite unui anumit om. O asemenea comoară nu trebuie căutată. Iese singură din pământ, noaptea, în chip de animal, și vine sub fereastra celui norocos, unde îl strigă pe nume.",
+     "Când omul iese, animalul îi spune: „Pălește-mă!”, adică lovește-mă. Trebuie să-l asculte, dar să dea o singură dată și să zică: „Odată m-o făcut mama, odată dau”. Atunci arătarea se preface într-o căldare care se răstoarnă și varsă banii cu zgomot."
+    ],
+    "sections": [
+     {
+      "title": "Ce culoare are părul",
+      "items": [
+       "Roșu-arămiu înseamnă bani de aramă, galben-roșcat înseamnă aur, iar alb înseamnă argint."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Cine lovește de două ori",
+      "items": [
+       "Se credea că omul care dă și a doua oară își pierde graiul sau rămâne înțepenit de o parte a trupului."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Cenușa de peste zi",
+      "items": [
+       "Locul unde s-a văzut noaptea flacăra se presăra ziua cu cenușă. Urmele de gheară de găină arătau bani curați, iar urmele de pisică, bani ai necuratului, pe care nu-i mai atinge nimeni."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "Din monografiile satelor"
+   },
+   "en": {
+    "title": "“Pălește-mă!”: the treasure that comes to the window by itself",
+    "kicker": "Money destined for someone rises from the earth at night, takes the shape of an animal and calls him by name.",
+    "place": "Burdujeni, Suceava",
+    "paragraphs": [
+     "Ecaterina V. Călinescu, of Burdujeni, told Elena Costache Găinariu that some treasures are “nămite”, meant for one particular person. Such a treasure need not be sought. It rises from the earth by itself, at night, in the shape of an animal, and comes beneath the lucky one’s window, where it calls him by name.",
+     "When he comes out, the animal says: “Pălește-mă!”, that is, strike me. He must obey, but strike only once and say: “Once my mother bore me, once I strike.” Then the apparition turns into a cauldron that tips over and pours out the money with a clatter."
+    ],
+    "sections": [
+     {
+      "title": "The colour of its coat",
+      "items": [
+       "Copper red means copper coins, reddish yellow means gold, and white means silver."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Whoever strikes twice",
+      "items": [
+       "It was believed that a man who strikes a second time loses his speech or is left stiff on one side of the body."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Ash by daylight",
+      "items": [
+       "The spot where the flame had been seen at night was sprinkled with ash by day. Hen’s claw marks showed clean money; cat’s prints showed money of the Evil One, which no one would touch again."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "From the village monographs"
+   },
+   "fr": {
+    "title": "« Pălește-mă ! » : le trésor qui vient tout seul à la fenêtre",
+    "kicker": "L’argent destiné à quelqu’un sort de terre la nuit, prend la forme d’un animal et l’appelle par son nom.",
+    "place": "Burdujeni, Suceava",
+    "paragraphs": [
+     "Ecaterina V. Călinescu, de Burdujeni, racontait à Elena Costache Găinariu que certains trésors sont « nămite », destinés à une personne précise. Un tel trésor n’a pas besoin d’être cherché. Il sort de terre tout seul, la nuit, sous la forme d’un animal, et vient sous la fenêtre du chanceux, où il l’appelle par son nom.",
+     "Quand l’homme sort, l’animal lui dit : « Pălește-mă ! », c’est-à-dire frappe-moi. Il doit obéir, mais ne frapper qu’une fois et dire : « Ma mère m’a fait une fois, je frappe une fois. » L’apparition se change alors en un chaudron qui se renverse et répand l’argent avec fracas."
+    ],
+    "sections": [
+     {
+      "title": "La couleur du poil",
+      "items": [
+       "Rouge cuivré annonce des pièces de cuivre, jaune roux de l’or, et blanc de l’argent."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Celui qui frappe deux fois",
+      "items": [
+       "On croyait que celui qui frappe une seconde fois perd la parole ou reste raide d’un côté du corps."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "La cendre du jour",
+      "items": [
+       "L’endroit où l’on avait vu la flamme la nuit était saupoudré de cendre le jour. Des traces de griffes de poule montraient un argent pur ; des traces de chat, l’argent du Malin, que personne ne touchait plus."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "Des monographies de villages"
+   },
+   "source": "Elena Costache Găinariu, Monografia comunei Burdujeni (1930), pp. 55–56, după spusele Ecaterinei V. Călinescu",
+   "citations": [
+    {
+     "author": "Elena Costache Găinariu",
+     "work": "Monografia comunei Burdujeni",
+     "year": "1930",
+     "locator": "pp. 55–56, după spusele Ecaterinei V. Călinescu"
+    }
+   ],
+   "locality": "Burdujeni",
+   "regions": [
+    "moldova"
+   ],
+   "related": [
+    "com_norocul",
+    "com_ard"
+   ],
+   "level": "A",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "who": "Izvod",
+     "what": "Fișă nouă, citită din carte."
+    }
+   ]
+  },
+  {
+   "id": "ms_burdujeni_scaldaciune",
+   "branch": "OBSTEA",
+   "state": "publicat",
+   "paid": false,
+   "emotion": "bucurie",
+   "ro": {
+    "title": "Scăldăciunea și cumătria: seara femeilor la Burdujeni",
+    "kicker": "Pe albiuța întoarsă cu fața în jos, nașa, moașa și vecinele ciocneau un păhărel cald.",
+    "place": "Burdujeni, Suceava",
+    "paragraphs": [
+     "La Burdujeni, când se năștea un copil, vecinele îi aduceau mamei „rodini”: păsări, ouă și mai ales dulciuri. A doua seară după botez venea petrecerea, cu „scăldăciunea” și „cumătria”.",
+     "Nașa, „cumătra cea mare”, scălda finul și îl închina mamei: „Poftim, de la noi fin, să dea Dumnezeu creștin”. Apa se vărsa sub un copac mare și frumos, cum e nucul. Covățica, adică albiuța, se întorcea acolo cu fața în jos, iar pe ea femeile puneau rachiu fiert cu zahăr, izmă și mirodenii. Bărbații nu erau primiți: stăteau în casă."
+    ],
+    "sections": [
+     {
+      "title": "Păcăleala moașei",
+      "items": [
+       "La masă, moașa îi aducea nașei copilul, dar întâi o „amăgea”: îi arăta alt prunc înfășat sau o păpușă făcută în grabă din cârpe.",
+       "Nașa punea de fiecare dată un dar de bani pe pieptul celui adus, până nimerea finul adevărat.",
+       "Apoi moașa trecea cu o farfurie cu pâine și sare și strângea „mulțămita” pentru ea."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Colacii și darurile",
+      "items": [
+       "Nașa primea colaci mari și frumoși și stofă de rochie sau o „casâncă” de îmbrobodit.",
+       "Nașii înstăriți îi dădeau finului o oaie, un purcel, un vițel sau chiar o vacă cu lapte."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "Din monografiile satelor"
+   },
+   "en": {
+    "title": "The scăldăciune and the cumătrie: the women’s evening at Burdujeni",
+    "kicker": "On the baby’s tub turned upside down, the godmother, the midwife and the neighbours clinked a warm little glass.",
+    "place": "Burdujeni, Suceava",
+    "paragraphs": [
+     "At Burdujeni, when a child was born, the neighbours brought the mother “rodini”: poultry, eggs and above all sweets. On the second evening after the christening came the party, with the “scăldăciune” (the bathing) and the “cumătrie” (the godparents’ feast).",
+     "The godmother, “cumătra cea mare”, bathed her godchild and presented him to the mother: “Here is a godchild from us, may God make him a Christian.” The water was poured under a large, handsome tree, such as a walnut. The covățică, the baby’s little tub, was turned upside down there, and on it the women set rachiu boiled with sugar, mint and spices. Men were not admitted: they stayed indoors."
+    ],
+    "sections": [
+     {
+      "title": "The midwife’s trick",
+      "items": [
+       "At table the midwife brought the godmother the child, but first she “deceived” her: she showed her another swaddled baby, or a doll made in haste from rags.",
+       "Each time the godmother laid a gift of money on the chest of the one brought to her, until she met the real godchild.",
+       "Then the midwife went round with bread and salt on a plate and collected the “mulțămită”, the thanks due to her."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Colaci and gifts",
+      "items": [
+       "The godmother received large, handsome colaci and dress cloth, or a “casâncă”, a headscarf.",
+       "Well-off godparents gave the child a sheep, a piglet, a calf or even a cow in milk."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "From the village monographs"
+   },
+   "fr": {
+    "title": "La scăldăciune et la cumătrie : le soir des femmes à Burdujeni",
+    "kicker": "Sur le petit cuveau retourné, la marraine, la sage-femme et les voisines trinquaient avec un petit verre chaud.",
+    "place": "Burdujeni, Suceava",
+    "paragraphs": [
+     "À Burdujeni, quand un enfant naissait, les voisines apportaient à la mère des « rodini » : volailles, œufs et surtout des douceurs. Le deuxième soir après le baptême venait la fête, avec la « scăldăciune » (le bain) et la « cumătrie » (le repas des parrains).",
+     "La marraine, « cumătra cea mare », baignait son filleul et le présentait à la mère : « Voici de notre part un filleul, que Dieu en fasse un chrétien. » L’eau était versée sous un grand et bel arbre, comme le noyer. On y retournait la covățică, le petit cuveau de l’enfant, et les femmes y posaient du rachiu bouilli avec du sucre, de la menthe et des épices. Les hommes n’étaient pas admis : ils restaient dans la maison."
+    ],
+    "sections": [
+     {
+      "title": "La ruse de la sage-femme",
+      "items": [
+       "À table, la sage-femme apportait l’enfant à la marraine, mais d’abord elle la « trompait » : elle lui montrait un autre bébé emmailloté ou une poupée faite à la hâte avec des chiffons.",
+       "À chaque fois la marraine posait un don d’argent sur la poitrine de celui qu’on lui apportait, jusqu’à tomber sur le vrai filleul.",
+       "Puis la sage-femme passait avec du pain et du sel sur une assiette et recueillait la « mulțămită », le remerciement qui lui revenait."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Les colaci et les cadeaux",
+      "items": [
+       "La marraine recevait de grands et beaux colaci et du tissu pour une robe, ou une « casâncă », un fichu.",
+       "Les parrains aisés donnaient au filleul une brebis, un porcelet, un veau ou même une vache laitière."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "Des monographies de villages"
+   },
+   "source": "Elena Costache Găinariu, Monografia comunei Burdujeni (1930), pp. 49–50",
+   "citations": [
+    {
+     "author": "Elena Costache Găinariu",
+     "work": "Monografia comunei Burdujeni",
+     "year": "1930",
+     "locator": "pp. 49–50"
+    }
+   ],
+   "locality": "Burdujeni",
+   "regions": [
+    "moldova"
+   ],
+   "related": [
+    "gor_nasterea"
+   ],
+   "level": "A",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "who": "Izvod",
+     "what": "Fișă nouă, citită din carte."
+    }
+   ]
+  },
+  {
+   "id": "ms_burdujeni_chemarea",
+   "branch": "OBSTEA",
+   "state": "publicat",
+   "paid": false,
+   "emotion": "bucurie",
+   "ro": {
+    "title": "Chemarea la nuntă: vorniceii cu urciorul prin Burdujeni",
+    "kicker": "„Nu bănuiți și cinstiți rachior din ist urcior”: așa se chema satul la nuntă.",
+    "place": "Burdujeni, Suceava",
+    "paragraphs": [
+     "Cu două-trei zile înainte de nuntă, uneori chiar duminica dimineața, vorniceii porneau „cu chemarea” prin Burdujeni. Duceau urcioare cu rachiu îndulcit cu miere și cinsteau pe fiecare om pe care îl pofteau.",
+     "Vorbeau în versuri. Cereau întâi voie să fie ascultați, apoi spuneau cine îi trimite: mireasa, mirele, nunii mari și socrii mari. Rugămintea era ca oamenii să facă „o cale și o cărare” până la casa lor, să se bucure cu mic, cu mare și să petreacă împreună."
+    ],
+    "sections": [
+     {
+      "title": "Din ziua nunții",
+      "items": [
+       "Înainte de plecarea la biserică, mirii îngenuncheau și un flăcău isteț spunea pentru ei, în versuri, „iertăciunea” către părinți.",
+       "Până la biserică se mergea pe jos, iar mirii îi pofteau la nuntă și pe cei ieșiți în drum să-i vadă.",
+       "La întoarcere, oamenii vărsau din loc în loc apă din cofe înaintea mirilor, ca urare de belșug. Pentru fiecare, mirele dădea un ban de argint."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Luni în zori",
+      "items": [
+       "Când mireasa își scotea beteala, nuna le spăla obrajii amândurora. Odinioară îi dăruia miresei doi galbeni, din care să-și facă cercei."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "Din monografiile satelor"
+   },
+   "en": {
+    "title": "The wedding call: the vornicei with their jug around Burdujeni",
+    "kicker": "“Take no offence, and drink a little rachiu from this jug”: this was how a village was called to a wedding.",
+    "place": "Burdujeni, Suceava",
+    "paragraphs": [
+     "Two or three days before the wedding, sometimes even on Sunday morning, the vornicei (the groom’s young men) set out “cu chemarea”, with the call, through Burdujeni. They carried jugs of rachiu sweetened with honey and offered a drink to everyone they invited.",
+     "They spoke in verse. First they asked leave to be heard, then they said who had sent them: the bride, the groom, the chief godparents and the parents-in-law. They begged people to make “a road and a path” to their home, to rejoice, young and old, and to feast together."
+    ],
+    "sections": [
+     {
+      "title": "On the wedding day",
+      "items": [
+       "Before leaving for church the couple knelt, and a quick-witted lad spoke for them in verse the “iertăciune”, the asking of the parents’ forgiveness.",
+       "They walked to church, and the couple also invited those who had come out to watch them pass.",
+       "On the way back people here and there poured water from pails before the couple, as a wish for plenty. For each, the groom gave a silver coin."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Monday at dawn",
+      "items": [
+       "When the bride took off her beteală (tinsel threads), the godmother washed both their faces. In earlier times she gave the bride two gold coins to have earrings made from."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "From the village monographs"
+   },
+   "fr": {
+    "title": "L’appel à la noce : les vornicei et leur cruche dans Burdujeni",
+    "kicker": "« Ne vous fâchez pas et buvez un peu de rachiu de cette cruche » : c’est ainsi qu’on appelait le village à la noce.",
+    "place": "Burdujeni, Suceava",
+    "paragraphs": [
+     "Deux ou trois jours avant la noce, parfois même le dimanche matin, les vornicei (les garçons d’honneur) partaient « cu chemarea », avec l’appel, à travers Burdujeni. Ils portaient des cruches de rachiu adouci au miel et offraient à boire à chaque personne qu’ils invitaient.",
+     "Ils parlaient en vers. Ils demandaient d’abord la permission d’être écoutés, puis disaient qui les envoyait : la mariée, le marié, les grands parrains et les beaux-parents. Ils priaient les gens de faire « un chemin et un sentier » jusqu’à leur maison, de se réjouir, petits et grands, et de festoyer ensemble."
+    ],
+    "sections": [
+     {
+      "title": "Le jour de la noce",
+      "items": [
+       "Avant de partir à l’église, les mariés s’agenouillaient et un garçon à l’esprit vif disait pour eux, en vers, l’« iertăciune », la demande de pardon aux parents.",
+       "On allait à l’église à pied, et les mariés invitaient aussi ceux qui étaient sortis pour les voir passer.",
+       "Au retour, les gens versaient çà et là l’eau de leurs seaux devant les mariés, en vœu d’abondance. Pour chacun, le marié donnait une pièce d’argent."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Le lundi à l’aube",
+      "items": [
+       "Quand la mariée ôtait sa beteală (fils brillants), la marraine leur lavait le visage à tous deux. Autrefois, elle offrait à la mariée deux pièces d’or pour s’en faire des boucles d’oreilles."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "Des monographies de villages"
+   },
+   "source": "Elena Costache Găinariu, Monografia comunei Burdujeni (1930), pp. 51–52",
+   "citations": [
+    {
+     "author": "Elena Costache Găinariu",
+     "work": "Monografia comunei Burdujeni",
+     "year": "1930",
+     "locator": "pp. 51–52"
+    }
+   ],
+   "locality": "Burdujeni",
+   "regions": [
+    "moldova"
+   ],
+   "related": [
+    "s_nunta_sambata",
+    "cm_nunta"
+   ],
+   "level": "A",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "who": "Izvod",
+     "what": "Fișă nouă, citită din carte."
+    }
+   ]
+  },
+  {
+   "id": "ms_burdujeni_claca",
+   "branch": "MUNCA",
+   "state": "publicat",
+   "paid": false,
+   "emotion": "bucurie",
+   "ro": {
+    "title": "Claca de la Burdujeni: casa lutuită cu horă la sfârșit",
+    "kicker": "La uns casa, la tors și la scărmănat pene venea tot satul tânăr, iar treaba „sporea văzând cu ochii”.",
+    "place": "Burdujeni, Suceava",
+    "paragraphs": [
+     "La Burdujeni, munca grea se făcea uneori cu clacă. Toți flăcăii și fetele din sat puteau veni, iar gospodarii la fel, dacă voiau.",
+     "Elena Costache Găinariu scria în 1930 că se cânta neîncetat și că glumele plăceau „ca sarea-n bucate”. Oboseala nu se pomenea. La popasuri și la sfârșit se încingea hora, cu strigături care treceau din gură în gură."
+    ],
+    "sections": [
+     {
+      "title": "Pentru ce se făcea clacă",
+      "items": [
+       "La învălătucit sau la uns o casă, adică la pereții de lut.",
+       "La furcărie, adică la tors.",
+       "La scărmănat pene.",
+       "La muncile câmpului."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "Din monografiile satelor"
+   },
+   "en": {
+    "title": "The clacă of Burdujeni: a house daubed with clay, and a horă at the end",
+    "kicker": "For daubing a house, spinning or stripping feathers all the young people came, and the work “grew before your eyes”.",
+    "place": "Burdujeni, Suceava",
+    "paragraphs": [
+     "At Burdujeni heavy work was sometimes done by clacă, neighbours working together for one household. All the lads and girls of the village could come, and the householders too, if they wished.",
+     "Elena Costache Găinariu wrote in 1930 that there was singing without pause and that jokes were as welcome “as salt in food”. No one spoke of being tired. At the breaks and at the end they struck up the horă, with strigături passing from mouth to mouth."
+    ],
+    "sections": [
+     {
+      "title": "What a clacă was held for",
+      "items": [
+       "For building up or daubing a house, that is, for its clay walls.",
+       "For the furcărie, that is, for spinning.",
+       "For stripping feathers.",
+       "For work in the fields."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "From the village monographs"
+   },
+   "fr": {
+    "title": "La clacă de Burdujeni : une maison enduite d’argile, et une horă pour finir",
+    "kicker": "Pour enduire une maison, filer ou effiler les plumes, toute la jeunesse venait, et le travail « avançait à vue d’œil ».",
+    "place": "Burdujeni, Suceava",
+    "paragraphs": [
+     "À Burdujeni, le gros travail se faisait parfois en clacă, l’entraide des voisins pour une maison. Tous les garçons et les filles du village pouvaient venir, et les chefs de famille aussi, s’ils le voulaient.",
+     "Elena Costache Găinariu écrivait en 1930 qu’on chantait sans arrêt et que les plaisanteries plaisaient « comme le sel dans les plats ». Personne ne parlait de fatigue. Aux pauses et à la fin, on lançait la horă, avec des strigături qui passaient de bouche en bouche."
+    ],
+    "sections": [
+     {
+      "title": "Pourquoi l’on faisait une clacă",
+      "items": [
+       "Pour monter ou enduire une maison, c’est-à-dire pour ses murs d’argile.",
+       "Pour la furcărie, c’est-à-dire pour filer.",
+       "Pour effiler les plumes.",
+       "Pour les travaux des champs."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "Des monographies de villages"
+   },
+   "source": "Elena Costache Găinariu, Monografia comunei Burdujeni (1930), p. 56",
+   "citations": [
+    {
+     "author": "Elena Costache Găinariu",
+     "work": "Monografia comunei Burdujeni",
+     "year": "1930",
+     "locator": "p. 56"
+    }
+   ],
+   "locality": "Burdujeni",
+   "regions": [
+    "moldova"
+   ],
+   "related": [
+    "ob_claca_porumb",
+    "cre_sezatoare"
+   ],
+   "level": "A",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "who": "Izvod",
+     "what": "Fișă nouă, citită din carte."
+    }
+   ]
+  },
+  {
+   "id": "ms_bunesti_oalele",
+   "branch": "IARNA",
+   "state": "publicat",
+   "paid": false,
+   "emotion": "curiozitate",
+   "season": "iarna",
+   "date": {
+    "month": 12,
+    "day": 31
+   },
+   "ro": {
+    "title": "Pusul oalelor la Bunești: ce găseai sub oală în seara de Anul Nou",
+    "kicker": "Un băiat și o fată ascundeau lucruri sub oale, iar ceilalți își alegeau soarta.",
+    "place": "Bunești, Argeș",
+    "paragraphs": [
+     "La Bunești, în Argeș, flăcăii și fetele mari se strângeau în seara de Anul Nou la o casă. În mijlocul odăii puneau o masă rotundă. Rămâneau doar un băiat și o fată, care așezau oalele cu gura în jos și ascundeau sub fiecare câte ceva. Ceilalți așteptau în odaia de alături.",
+     "Apoi intrau cu toții și fiecare își alegea o oală. Preotul N. Iancu a scris în 1934 cum se tălmăcea ce ieșea la iveală."
+    ],
+    "sections": [
+     {
+      "title": "Ce spuneau oalele",
+      "items": [
+       "Pieptenele: băiatul va lua o fată săracă.",
+       "Banii: fata va lua un bărbat bogat.",
+       "Țuica, tutunul sau cărțile de joc: ursitul va fi bețiv și tutunar.",
+       "Lumânarea și tămâia: semn rău.",
+       "Se mai puneau porumb, mere, pere și nuci."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Parul legat cu arnici",
+      "items": [
+       "În aceeași seară ieșeau afară și legau cu un fir de arnici câte un par din gard, pe întuneric.",
+       "Dimineața se uitau: par înalt, ursit înalt; par cu coajă, om bogat; par fără coajă, om sărac."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "Din monografiile satelor"
+   },
+   "en": {
+    "title": "The setting of the pots at Bunești: what you found under the pot on New Year’s Eve",
+    "kicker": "A boy and a girl hid things under pots, and the others chose their fate.",
+    "place": "Bunești, Argeș",
+    "paragraphs": [
+     "At Bunești, in Argeș, the lads and grown girls gathered at one house on New Year’s Eve. In the middle of the room they set a round table. Only one boy and one girl stayed, who placed the pots upside down and hid something under each. The others waited in the next room.",
+     "Then they all came in and each chose a pot. In 1934 the priest N. Iancu wrote down how the finds were read."
+    ],
+    "sections": [
+     {
+      "title": "What the pots said",
+      "items": [
+       "The comb: the lad will marry a poor girl.",
+       "The money: the girl will marry a rich man.",
+       "Țuică, tobacco or playing cards: the destined husband will be a drinker and a smoker.",
+       "The candle and the incense: a bad sign.",
+       "Maize, apples, pears and walnuts were also used."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "The stake tied with arnici",
+      "items": [
+       "That same evening they went outside and, in the dark, each tied a fence stake with a thread of arnici (embroidery cotton).",
+       "In the morning they looked: a tall stake, a tall match; a stake with bark, a rich one; a stake without bark, a poor one."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "From the village monographs"
+   },
+   "fr": {
+    "title": "La pose des pots à Bunești : ce qu’on trouvait sous le pot le soir du Nouvel An",
+    "kicker": "Un garçon et une fille cachaient des objets sous des pots, et les autres choisissaient leur sort.",
+    "place": "Bunești, Argeș",
+    "paragraphs": [
+     "À Bunești, dans l’Argeș, les garçons et les grandes filles se réunissaient dans une maison le soir du Nouvel An. Au milieu de la pièce, ils installaient une table ronde. Seuls restaient un garçon et une fille, qui posaient les pots à l’envers et cachaient quelque chose sous chacun. Les autres attendaient dans la pièce voisine.",
+     "Puis tous entraient et chacun choisissait un pot. En 1934, le prêtre N. Iancu a noté comment on lisait les trouvailles."
+    ],
+    "sections": [
+     {
+      "title": "Ce que disaient les pots",
+      "items": [
+       "Le peigne : le garçon épousera une fille pauvre.",
+       "L’argent : la fille épousera un homme riche.",
+       "La țuică, le tabac ou les cartes à jouer : le promis sera buveur et fumeur.",
+       "Le cierge et l’encens : mauvais signe.",
+       "On mettait aussi du maïs, des pommes, des poires et des noix."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Le pieu noué d’arnici",
+      "items": [
+       "Le même soir, ils sortaient et, dans le noir, chacun nouait un fil d’arnici (coton à broder) à un pieu de la clôture.",
+       "Le matin, ils regardaient : pieu haut, promis grand ; pieu avec écorce, homme riche ; pieu sans écorce, homme pauvre."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "Des monographies de villages"
+   },
+   "source": "N. Iancu, Monografia comunei Bunești din județul Argeș (1934), p. 31",
+   "citations": [
+    {
+     "author": "N. Iancu",
+     "work": "Monografia comunei Bunești din județul Argeș",
+     "year": "1934",
+     "locator": "p. 31"
+    }
+   ],
+   "locality": "Bunești",
+   "regions": [
+    "muntenia"
+   ],
+   "related": [
+    "h_sfvasile"
+   ],
+   "level": "A",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "who": "Izvod",
+     "what": "Fișă nouă, citită din carte."
+    }
+   ]
+  },
+  {
+   "id": "ms_bunesti_hora",
+   "branch": "OBSTEA",
+   "state": "publicat",
+   "paid": false,
+   "emotion": "bucurie",
+   "ro": {
+    "title": "Hora de la Bunești și râsul bătrânilor",
+    "kicker": "Peste o sută cincizeci de fete jucau duminica, iar dansurile de la oraș nu prindeau.",
+    "place": "Bunești, Argeș",
+    "paragraphs": [
+     "Duminica și la sărbători, după masă, flăcăii și fetele din Bunești veneau la horă, în fața cârciumii, unde cântau lăutarii. Preotul N. Iancu socotea în 1934 peste o sută cincizeci de fete și mai puțini băieți. Cei mai în vârstă jucau seara, pe la nunți.",
+     "Dansurile noi de la oraș, shimmy, tango și charleston, nu aveau loc aici. Când venea cineva și le juca, bătrânii râdeau: „Parcă sunt maimuțe”."
+    ],
+    "sections": [
+     {
+      "title": "Ce se juca",
+      "items": [
+       "Brâulețul, Banu Mărăcine, Sârba, Ungureasca, Alunelu, Simianca, Perinița, Polca, Sârba lui 22 și Hora mare."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "O strigătură de atunci",
+      "items": [
+       "„Foaie verde busuioc, / Nici cu asta n-avui loc! / Aoleo, ce nătântoală, / Mi-a mâncat varza din oală!”"
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "Din monografiile satelor"
+   },
+   "en": {
+    "title": "The horă of Bunești and the old people’s laughter",
+    "kicker": "More than a hundred and fifty girls danced on Sundays, and town dances did not catch on.",
+    "place": "Bunești, Argeș",
+    "paragraphs": [
+     "On Sundays and feast days, after the midday meal, the lads and girls of Bunești came to the horă in front of the tavern, where the lăutari played. In 1934 the priest N. Iancu counted more than a hundred and fifty girls and fewer boys. Older people danced in the evening, at weddings.",
+     "The new dances from town, the shimmy, the tango and the charleston, had no place here. When someone came and danced them, the old people laughed: “They look like monkeys.”"
+    ],
+    "sections": [
+     {
+      "title": "What was danced",
+      "items": [
+       "Brâulețul, Banu Mărăcine, Sârba, Ungureasca, Alunelu, Simianca, Perinița, Polca, Sârba lui 22 and Hora mare."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "A strigătură of the time",
+      "items": [
+       "“Green leaf of basil, / No luck with this one either! / Oh dear, what a silly girl, / She ate the cabbage out of my pot!”"
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "From the village monographs"
+   },
+   "fr": {
+    "title": "La horă de Bunești et le rire des vieux",
+    "kicker": "Plus de cent cinquante filles dansaient le dimanche, et les danses de la ville ne prenaient pas.",
+    "place": "Bunești, Argeș",
+    "paragraphs": [
+     "Le dimanche et les jours de fête, après le repas, les garçons et les filles de Bunești venaient à la horă, devant l’auberge, où jouaient les lăutari. En 1934, le prêtre N. Iancu comptait plus de cent cinquante filles et moins de garçons. Les plus âgés dansaient le soir, aux noces.",
+     "Les danses nouvelles de la ville, shimmy, tango et charleston, n’avaient pas leur place ici. Quand quelqu’un venait les danser, les vieux riaient : « On dirait des singes. »"
+    ],
+    "sections": [
+     {
+      "title": "Ce qu’on dansait",
+      "items": [
+       "Brâulețul, Banu Mărăcine, Sârba, Ungureasca, Alunelu, Simianca, Perinița, Polca, Sârba lui 22 et Hora mare."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Une strigătură de l’époque",
+      "items": [
+       "« Feuille verte de basilic, / Pas de chance avec celle-ci non plus ! / Oh là là, quelle sotte, / Elle a mangé le chou de ma marmite ! »"
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "Des monographies de villages"
+   },
+   "source": "N. Iancu, Monografia comunei Bunești din județul Argeș (1934), p. 30",
+   "citations": [
+    {
+     "author": "N. Iancu",
+     "work": "Monografia comunei Bunești din județul Argeș",
+     "year": "1934",
+     "locator": "p. 30"
+    }
+   ],
+   "locality": "Bunești",
+   "regions": [
+    "muntenia"
+   ],
+   "related": [
+    "sz1_strigaturi"
+   ],
+   "level": "A",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "who": "Izvod",
+     "what": "Fișă nouă, citită din carte."
+    }
+   ]
+  },
+  {
+   "id": "ms_bunesti_zile_oprite",
+   "branch": "CALENDAR",
+   "state": "publicat",
+   "paid": false,
+   "emotion": "curiozitate",
+   "ro": {
+    "title": "„Calendarul babelor” de la Bunești: zile în care nu se lucra",
+    "kicker": "Un preot a scris, lună de lună, ce zile țineau femeile din sat și de ce se temeau.",
+    "place": "Bunești, Argeș",
+    "paragraphs": [
+     "Preotul N. Iancu nu era de acord cu „sărbătorile băbești” și spunea că aduc multă pagubă. Tocmai de aceea le-a scris pe toate: ce zi se ține în satul lui, ce nu se face și de ce e rău.",
+     "Multe apărau de o primejdie anume. Cine lucra de Circovii Marinei, trei zile înainte și trei după Sfânta Marina, rămânea „circov” toată vara, adică bolnav."
+    ],
+    "sections": [
+     {
+      "title": "Iarna și primăvara",
+      "items": [
+       "1 februarie, Trif: nu se coase și nu se bat cuie, că vin lăcustele. Bătrânii țineau minte că, demult, norii de lăcuste acoperiseră soarele.",
+       "Sâmbăta lăsatului sec de brânză: „a căzut Lazăr”, așa că e rău de căzături.",
+       "Miercurea strâmbă, prima din Postul Mare: cine lucrează se pocește.",
+       "Trei marți și trei joi după Paște: e rău de slăbiciune."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Vara",
+      "items": [
+       "La 1 iulie nu se pune cloșca: puii ies „lunatici” și mor unul câte unul.",
+       "11, 14 și 19 iunie: dacă lucrezi, bate piatra și se alege praful de toată munca.",
+       "22 iulie, „Opârlia”: dai peste o oală fierbinte și te arzi."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Toamna",
+      "items": [
+       "14 octombrie, Vinerea Mare: „s-a rușit codrul pe poale”. O țin mai ales fetele care vor să se mărite.",
+       "Filipii, trei în dulce și trei în post: nu se coase, nu se țese și nu se mătură, din pricina lupilor.",
+       "Copilul se dă la școală lunea; în altă zi nu-i merge bine."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "Din monografiile satelor"
+   },
+   "en": {
+    "title": "“Calendarul babelor” at Bunești: days when no one worked",
+    "kicker": "Month by month, a priest wrote down which days the village women kept and what they feared.",
+    "place": "Bunești, Argeș",
+    "paragraphs": [
+     "The priest N. Iancu did not approve of the “sărbători băbești”, the old wives’ holy days, and said they did much damage. For that very reason he wrote them all down: which day is kept in his village, what is not done and why it is dangerous.",
+     "Many guarded against one particular peril. Whoever worked during the Circovii Marinei, three days before and three after the feast of Sfânta Marina, remained “circov” all summer, that is, ailing."
+    ],
+    "sections": [
+     {
+      "title": "Winter and spring",
+      "items": [
+       "1 February, Trif: no sewing and no hammering of nails, or the locusts come. Old people remembered how, long ago, clouds of locusts had covered the sun.",
+       "The Saturday before Lent: “Lazarus fell”, so it is a bad day for falls.",
+       "Miercurea strâmbă, the crooked Wednesday, first of Lent: whoever works is struck crooked.",
+       "Three Tuesdays and three Thursdays after Easter: they bring weakness."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Summer",
+      "items": [
+       "On 1 July no hen is set on eggs: the chicks hatch “lunatici” and die one by one.",
+       "11, 14 and 19 June: if you work, hail falls and all your labour turns to dust.",
+       "22 July, “Opârlia”, the scalding day: you knock against a hot pot and burn yourself."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "Autumn",
+      "items": [
+       "14 October, Vinerea Mare: “the forest has reddened at its hem”. It is kept above all by girls who want to marry.",
+       "The Filipi, three before the fast and three within it: no sewing, no weaving and no sweeping, because of the wolves.",
+       "A child is sent to school on a Monday; on another day it will not go well for him."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "From the village monographs"
+   },
+   "fr": {
+    "title": "« Calendarul babelor » à Bunești : les jours où l’on ne travaillait pas",
+    "kicker": "Mois après mois, un prêtre a noté quels jours gardaient les femmes du village et ce qu’elles craignaient.",
+    "place": "Bunești, Argeș",
+    "paragraphs": [
+     "Le prêtre N. Iancu n’approuvait pas les « sărbători băbești », les fêtes de bonnes femmes, et disait qu’elles causaient bien des dommages. C’est justement pourquoi il les a toutes notées : quel jour on garde dans son village, ce qu’on ne fait pas et pourquoi c’est dangereux.",
+     "Beaucoup protégeaient d’un péril précis. Qui travaillait pendant les Circovii Marinei, trois jours avant et trois jours après la Sfânta Marina, restait « circov » tout l’été, c’est-à-dire souffrant."
+    ],
+    "sections": [
+     {
+      "title": "L’hiver et le printemps",
+      "items": [
+       "1er février, Trif : on ne coud pas et on ne plante pas de clous, sinon les sauterelles arrivent. Les vieux se souvenaient que, jadis, des nuées de sauterelles avaient couvert le soleil.",
+       "Le samedi avant le Carême : « Lazare est tombé », c’est donc un mauvais jour pour les chutes.",
+       "Miercurea strâmbă, le mercredi tordu, premier du Carême : qui travaille devient tordu.",
+       "Trois mardis et trois jeudis après Pâques : ils apportent la faiblesse."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "L’été",
+      "items": [
+       "Le 1er juillet, on ne met pas de poule à couver : les poussins naissent « lunatici » et meurent un à un.",
+       "Les 11, 14 et 19 juin : si l’on travaille, la grêle tombe et tout l’ouvrage part en poussière.",
+       "22 juillet, « Opârlia », le jour des brûlures : on heurte une marmite chaude et l’on se brûle."
+      ],
+      "kind": "fapt"
+     },
+     {
+      "title": "L’automne",
+      "items": [
+       "14 octobre, Vinerea Mare : « la forêt a rougi par le bas ». Ce jour est gardé surtout par les filles qui veulent se marier.",
+       "Les Filipi, trois avant le jeûne et trois pendant : on ne coud pas, on ne tisse pas et on ne balaie pas, à cause des loups.",
+       "On envoie l’enfant à l’école un lundi ; un autre jour, cela ne lui réussirait pas."
+      ],
+      "kind": "fapt"
+     }
+    ],
+    "group": "Des monographies de villages"
+   },
+   "source": "N. Iancu, Monografia comunei Bunești din județul Argeș (1934), pp. 31–36",
+   "citations": [
+    {
+     "author": "N. Iancu",
+     "work": "Monografia comunei Bunești din județul Argeș",
+     "year": "1934",
+     "locator": "pp. 31–36"
+    }
+   ],
+   "locality": "Bunești",
+   "regions": [
+    "muntenia"
+   ],
+   "related": [
+    "cod_sarbatori_pagane",
+    "pob_sarbatori_babesti"
+   ],
+   "level": "A",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "who": "Izvod",
+     "what": "Fișă nouă, citită din carte."
+    }
+   ]
+  }
+ ]
+}
