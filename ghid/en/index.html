@@ -13,16 +13,18 @@
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#7a0f17">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js acasa'</script>
 <style>
 :root{--rosu:#9B141E;--rosu2:#7a0f17;--hartie:#F6EEDC;--aur:#F1C35C;--ink:#2a1d18;--fd:'Cormorant Garamond',Georgia,serif;--fb:'Source Sans 3','Segoe UI',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:52px}
+html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{font:18px/1.5 var(--fb);background:var(--hartie);color:var(--ink);overflow-wrap:break-word}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--aur);outline-offset:3px}
 .lat{max-width:1240px;margin:0 auto;padding:0 24px}
-.sus{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;padding:10px 24px;background:var(--rosu2);color:var(--hartie);font-weight:600;font-size:16px}
+.sus{position:sticky;top:0;z-index:6;display:flex;justify-content:space-between;align-items:center;gap:8px 24px;padding:10px 24px;background:var(--rosu2);color:var(--hartie);font-weight:600;font-size:16px}
+.sus .nume{font:700 30px/1 var(--fd);padding:4px 0}
 .sus nav{display:flex;flex-wrap:wrap;gap:2px 20px}
 .sus a{text-decoration:none;padding:6px 0}.sus a:hover,.sus [aria-current]{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
 header{background:var(--rosu);color:var(--hartie);overflow:hidden}
@@ -32,27 +34,22 @@ h1{font:700 clamp(48px,6.4vw,84px)/.95 var(--fd);font-variant-numeric:lining-num
 .play{display:inline-block;background:var(--hartie);color:var(--rosu2);font-weight:700;font-size:20px;padding:14px 28px;border-radius:40px;text-decoration:none}
 .play:hover{background:#fff}
 .mici{margin-top:14px;font-size:17px}
-.evantai{display:flex;justify-content:center;align-self:end;height:470px;padding-top:40px}
-.evantai img{width:178px;height:auto;align-self:flex-start;border-radius:20px;flex:none;margin:0 -31px;box-shadow:0 14px 34px #0007}
-.evantai img:nth-child(3){z-index:3;margin-top:0}.evantai img:nth-child(2),.evantai img:nth-child(4){z-index:2;margin-top:44px}.evantai img:nth-child(1),.evantai img:nth-child(5){margin-top:88px}
-.cuprins{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--hartie)}
-.cuprins div{max-width:1240px;margin:0 auto;display:flex;overflow-x:auto;padding:0 12px;scrollbar-width:none}
-.cuprins div::-webkit-scrollbar{display:none}
-.cuprins a{white-space:nowrap;text-decoration:none;font-size:16px;font-weight:600;padding:13px 12px;border-bottom:3px solid transparent}
-.cuprins a:hover,.cuprins a.aici{border-color:var(--aur)}
-section{padding:64px 0}
-.cap{max-width:760px;margin-bottom:32px}
+.evantai{display:flex;justify-content:center;align-self:end;height:540px;padding-top:56px}
+.evantai img{width:228px;height:auto;align-self:flex-start;border-radius:24px;flex:none;margin:64px -14px 0;box-shadow:0 14px 34px #0007}
+.evantai img:nth-child(2){z-index:3;margin-top:0}
+section{padding:104px 0}
+.cap{max-width:760px;margin-bottom:56px}
 h2{font:700 clamp(36px,4.6vw,54px)/1.05 var(--fd);font-variant-numeric:lining-nums;text-wrap:balance}
 .cap p{font-size:20px;margin-top:10px}
 .fel{display:inline-block;vertical-align:middle;margin-left:14px;font:600 16px/1 var(--fb);padding:7px 12px;border:1.5px solid currentColor;border-radius:20px}
-.rand{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:40px 28px}
-.unul{grid-template-columns:minmax(230px,280px)}
-figure{scroll-margin-top:80px;min-width:0}
+.rand{display:grid;grid-template-columns:repeat(3,minmax(0,300px));justify-content:space-between;gap:88px 56px}
+section{scroll-margin-top:56px}
+figure{scroll-margin-top:90px;min-width:0}
 figure button{display:block;width:100%;border:0;background:none;padding:0;cursor:zoom-in;border-radius:18px}
 figure img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--chenar,#d8c8a8);background:var(--gol,#fff)}
-figcaption{padding:14px 2px 0}
-h3{font:700 25px/1.12 var(--fd);font-variant-numeric:lining-nums}
-figcaption p{font-size:17px;margin-top:6px}
+figcaption{padding:22px 2px 0}
+h3{font:700 28px/1.12 var(--fd);font-variant-numeric:lining-nums}
+figcaption p{font-size:18px;margin-top:10px}
 .nou{display:inline-block;font-size:15px;font-weight:700;color:var(--accent,var(--rosu));margin-top:3px}
 figure:target button{outline:4px solid var(--aur);outline-offset:4px}
 .ton-ie:nth-of-type(odd){background:#fbf6ea}
@@ -61,11 +58,18 @@ figure:target button{outline:4px solid var(--aur);outline-offset:4px}
 .ton-vatra{background:#1c0f09;color:#f7e6cd;--chenar:#5b3a22;--gol:#120a06;--accent:#f0a24b}
 .ton-satul{background:#cfe6f5;color:#1d2a33;--chenar:#9cc3dc;--gol:#e6f2fa}
 .ton-constelatie{background:#0b1538;color:#f0ead6;--chenar:#3a4a80;--gol:#0a1230;--accent:#e5c06a}
-.noutati{background:#fbf6ea}
-.noutati ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
-.noutati li a{display:block;padding:10px 16px;border:2px dashed #c9787d;border-radius:12px;background:#fff;text-decoration:none;font-weight:600;color:var(--rosu2)}
-.noutati li a:hover{border-style:solid}
-.plus{margin-top:20px;max-width:760px}
+.inceput-pagina{background:#fbf6ea}
+.carti{display:flex;flex-wrap:wrap;justify-content:center;gap:72px 56px}
+.carti a{display:block;flex:0 1 350px;text-decoration:none;font-size:18px}
+.carti img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:22px;border:1px solid #d8c8a8}
+.carti b{display:block;font:700 34px/1.1 var(--fd);color:var(--rosu2);margin:22px 0 6px;font-variant-numeric:lining-nums}
+.carti a:hover b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.ce-nou{max-width:720px;margin:112px auto 0;text-align:center}.ce-nou h2{font-size:40px}.ce-nou p{font-size:20px;margin-top:14px}
+.inapoi{display:none}
+.js.acasa .grup,.js .grup:not(.deschis),.js.acasa .final,.js:not(.acasa) header,.js:not(.acasa) .inceput-pagina,.js:not(.acasa) .nume{display:none}
+.js:not(.acasa) .inapoi{display:block;font-size:19px;line-height:26px}
+.urm{padding:72px 24px;text-align:center;background:#fbf6ea}
+.urm a{font:700 34px/1.2 var(--fd);color:var(--rosu2);font-variant-numeric:lining-nums;text-underline-offset:6px;text-decoration-thickness:2px}
 .final{background:var(--rosu);color:var(--hartie);text-align:center}.final p{font-size:20px;margin:10px 0 26px}
 footer{padding:32px 24px 48px;text-align:center;font-size:16px;max-width:820px;margin:0 auto}footer p+p{margin-top:12px}
 dialog{border:0;padding:0;margin:auto;width:100vw;height:100dvh;max-width:none;max-height:none;background:#0d0b0af5;color:#f6eedc}
@@ -76,10 +80,12 @@ dialog button{border:0;background:none;color:inherit;font:400 60px/1 var(--fd);w
 dialog .x{position:absolute;top:10px;right:14px;font-size:46px}
 @media (max-width:860px){
 header .lat{grid-template-columns:1fr;padding-top:44px;gap:24px;min-height:0}
-.evantai{height:290px;padding-top:0}.evantai img{width:138px;margin:0 -34px;border-radius:14px}
-section{padding:48px 0}
-.rand:not(.unul){display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:18px;margin:0 -24px;padding:6px 24px 16px;scroll-padding:24px}
-.rand:not(.unul) figure{flex:0 0 min(60vw,240px);scroll-snap-align:start}
+.evantai{height:320px;padding-top:0}.evantai img{width:150px;margin:44px -22px 0;border-radius:16px}
+section{padding:72px 0}.cap{margin-bottom:36px}
+.carti{gap:56px}.carti a{flex:0 0 100%}.carti img{aspect-ratio:4/3}.ce-nou{margin-top:80px}
+.rand.unul{grid-template-columns:minmax(0,300px);justify-content:center}
+.rand:not(.unul){display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:28px;margin:0 -24px;padding:6px 24px 16px;scroll-padding:24px}
+.rand:not(.unul) figure{flex:0 0 min(74vw,300px);scroll-snap-align:start}
 dialog[open]{grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) auto auto;gap:8px;padding:12px 16px}
 dialog img{grid-column:1/3;grid-row:1;justify-self:center;height:auto;width:auto;max-height:100%;max-width:100%;min-height:0}
 dialog div{grid-column:1/3;grid-row:2}dialog h3{font-size:27px}dialog p{font-size:17px;margin-top:4px}
@@ -87,15 +93,13 @@ dialog .st,dialog .dr{grid-row:3;height:52px}
 dialog .x{background:#0d0b0acc;border-radius:50%;width:52px;height:52px;font-size:38px}
 }
 </style></head><body>
-<div class="sus"><nav aria-label="Izvod"><a href="/aplicatie/">The app</a><a href="/sat/">The village</a><a href="/colorat/">Colouring pages</a><a href="/tiparit/">Printables</a></nav>
-<nav aria-label="Language" class="limbi"><a href="/ghid/" hreflang="ro" lang="ro">RO</a><a href="/ghid/en/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ghid/fr/" hreflang="fr" lang="fr">FR</a></nav></div>
+<div class="sus"><a class="nume" href="/ghid/en/">Izvod</a><a class="inapoi" href="#cuprins">‹ Contents</a><nav aria-label="Language" class="limbi"><a href="/ghid/" hreflang="ro" lang="ro">RO</a><a href="/ghid/en/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ghid/fr/" hreflang="fr" lang="fr">FR</a></nav></div>
 <header><div class="lat"><div><h1>Izvod, screen by screen</h1><p class="lead">Izvod is an app about the old Romanian village. Here is everything in it, shown and briefly explained: five themes, 13 branches, games, widgets and wallpapers.</p>
 <a class="play" href="https://play.google.com/store/apps/details?id=ro.izvod.app&hl=en">Get it on Google Play</a><p class="mici">Free · no ads · no account</p><p class="mici"><a href="https://youtu.be/GVFlgh6d-WE">Watch the video on YouTube (in Romanian)</a></p></div>
-<div class="evantai" aria-hidden="true"><img src="/ghid/poze/sa-sat.webp" alt="" width="540" height="1148"><img src="/ghid/poze/va-foc.webp" alt="" width="540" height="1148"><img src="/ghid/poze/azi.webp" alt="" width="540" height="1148"><img src="/ghid/poze/st-cer.webp" alt="" width="540" height="1148"><img src="/ghid/poze/co-cer.webp" alt="" width="540" height="1148"></div></div></header>
-<nav class="cuprins" aria-label="Chapters"><div><a href="#inceput">First steps</a><a href="#azi">The Ie theme: the Today page</a><a href="#ziua-ta">Your day and the Babe</a><a href="#cauta">Search</a><a href="#fisa">An entry</a><a href="#ramuri">The 13 branches</a><a href="#jocuri">The games</a><a href="#teme">Five themes</a><a href="#stelute">Steluțe</a><a href="#vatra">Vatra</a><a href="#satul">Satul</a><a href="#constelatie">Constelație</a><a href="#telefon">For your phone</a><a href="#surse">Books, sources and settings</a></div></nav>
-<main><section class="noutati"><div class="lat"><div class="cap"><h2>What’s new in version 0.8.0</h2><p>Tap a name to go to its screen.</p></div>
-<ul><li><a href="#ziua-ta">Your day in the village calendar</a></li><li><a href="#babele">The Babe</a></li><li><a href="#despre-fisa">About this entry</a></li><li><a href="#zi-cu-zi">Day by day</a></li><li><a href="#mitologie">Mythology and folktales</a></li><li><a href="#ecouri">Echoes by theme</a></li><li><a href="#zone">Regions and ethnographic zones</a></li><li><a href="#motive">Motif archive</a></li><li><a href="#herbar">Folk herbarium</a></li><li><a href="#coase">Stitch the ie</a></li><li><a href="#motivul">Name the motif</a></li><li><a href="#regiune">Which region is it from?</a></li><li><a href="#adevarat">True or legend?</a></li><li><a href="#biblioteca">Library</a></li><li><a href="#enciclopedia">Encyclopedia</a></li><li><a href="#arhiva-foto">Photo archive</a></li></ul><p class="plus">Also: your progress saved to a file, several recorded stories, and an app a quarter smaller.</p><p class="plus">The screenshots are in Romanian. The app itself is also fully available in English and French.</p></div></section>
-<section id="inceput" class="ton-ie"><div class="lat"><div class="cap"><h2>First steps</h2><p>Three short steps and you are in the village.</p></div>
+<div class="evantai" aria-hidden="true"><img src="/ghid/poze/va-foc.webp" alt="" width="540" height="1148"><img src="/ghid/poze/azi.webp" alt="" width="540" height="1148"><img src="/ghid/poze/st-cer.webp" alt="" width="540" height="1148"></div></div></header>
+<main><section class="inceput-pagina" id="cuprins"><div class="lat"><nav class="carti" aria-label="Contents"><a href="#inceput"><img src="/ghid/poze/azi.webp" alt="" width="540" height="1148" style="object-position:50% 0"><span><b>First steps</b>The Today page, search and an entry</span></a><a href="#ramuri"><img src="/ghid/poze/poveste.webp" alt="" width="540" height="1148" style="object-position:50% 62%"><span><b>The 13 branches</b>Calendar, stories, dress, map and the rest</span></a><a href="#jocuri"><img src="/ghid/poze/gospodaria.webp" alt="" width="540" height="1148" style="object-position:50% 36%"><span><b>The games</b>Words, differences, stitching and riddles</span></a><a href="#teme"><img src="/ghid/poze/va-foc.webp" alt="" width="540" height="1148" style="object-position:50% 92%"><span><b>Five themes</b>Ie, Steluțe, Vatra, Satul and Constelație</span></a><a href="#telefon"><img src="/ghid/poze/veghe.webp" alt="" width="540" height="1148" style="object-position:50% 40%"><span><b>For your phone</b>Wallpapers, weather, widgets and settings</span></a></nav>
+<div class="ce-nou"><h2>What’s new</h2><p>Version 0.8.0 brings a library, a herbarium, archives of motifs and photographs, and four new games.</p><p>The screenshots are in Romanian. The app itself is also fully available in English and French.</p></div></div></section>
+<div class="grup" data-grup="inceput"><section id="inceput" class="ton-ie"><div class="lat"><div class="cap"><h2>First steps</h2><p>Three short steps and you are in the village.</p></div>
 <div class="rand"><figure id="limba"><button type="button" aria-label="View larger: Choose a language"><img src="/ghid/poze/limba.webp" alt="Choose a language" width="540" height="1148" loading="lazy"></button><figcaption><h3>Choose a language</h3><p>Romanian, English or French. You can change it any time in the settings.</p></figcaption></figure>
 <figure id="bun-venit"><button type="button" aria-label="View larger: Welcome"><img src="/ghid/poze/bun-venit.webp" alt="Welcome" width="540" height="1148" loading="lazy"></button><figcaption><h3>Welcome</h3><p>The first screen shows the feast of the day. Read it now, or go straight into Izvod.</p></figcaption></figure>
 <figure id="interese"><button type="button" aria-label="View larger: What interests you?"><img src="/ghid/poze/interese.webp" alt="What interests you?" width="540" height="1148" loading="lazy"></button><figcaption><h3>What interests you?</h3><p>Pick what you like: mythology, stories, houses, dress, food. Your choices come first in the bottom bar and are suggested more often.</p></figcaption></figure>
@@ -120,7 +124,8 @@ dialog .x{background:#0d0b0acc;border-radius:50%;width:52px;height:52px;font-siz
 <figure id="cuvant"><button type="button" aria-label="View larger: The old words"><img src="/ghid/poze/cuvant.webp" alt="The old words" width="540" height="1148" loading="lazy"></button><figcaption><h3>The old words</h3><p>Tap an underlined word to learn what it means, without leaving the entry.</p></figcaption></figure>
 <figure id="sursa"><button type="button" aria-label="View larger: The source and what comes next"><img src="/ghid/poze/sursa.webp" alt="The source and what comes next" width="540" height="1148" loading="lazy"></button><figcaption><h3>The source and what comes next</h3><p>At the bottom is the book the entry comes from. The black card takes you to the entry linked to it.</p></figcaption></figure>
 <figure id="despre-fisa"><button type="button" aria-label="View larger: About this entry"><img src="/ghid/poze/despre-fisa.webp" alt="About this entry" width="540" height="1148" loading="lazy"></button><figcaption><h3>About this entry</h3><span class="nou">new in 0.8.0</span><p>The category, the region, the works cited and how reliable the source is, from A to D.</p></figcaption></figure></div></div></section>
-<section id="ramuri" class="ton-ie"><div class="lat"><div class="cap"><h2>The 13 branches</h2><p>More than 2,300 free entries, written from old books and museums across Romania.</p></div>
+<p class="urm"><a href="#ramuri">Next: The 13 branches ›</a></p></div>
+<div class="grup" data-grup="ramuri"><section id="ramuri" class="ton-ie"><div class="lat"><div class="cap"><h2>The 13 branches</h2><p>More than 2,300 free entries, written from old books and museums across Romania.</p></div>
 <div class="rand"><figure id="calendar"><button type="button" aria-label="View larger: Village calendar"><img src="/ghid/poze/calendar.webp" alt="Village calendar" width="540" height="1148" loading="lazy"></button><figcaption><h3>Village calendar</h3><p>The feasts of the year in order, each with its customs and beliefs.</p></figcaption></figure>
 <figure id="zi-cu-zi"><button type="button" aria-label="View larger: Day by day"><img src="/ghid/poze/zi-cu-zi.webp" alt="Day by day" width="540" height="1148" loading="lazy"></button><figcaption><h3>Day by day</h3><span class="nou">new in 0.8.0</span><p>The whole year, day after day, with what the sources say about each. Days the sources do not mention are left empty.</p></figcaption></figure>
 <figure id="povesti"><button type="button" aria-label="View larger: Stories and sayings from the elders"><img src="/ghid/poze/povesti.webp" alt="Stories and sayings from the elders" width="540" height="1148" loading="lazy"></button><figcaption><h3>Stories and sayings from the elders</h3><p>Memories, riddles, proverbs, strigături and songs. The red button is for your own story.</p></figcaption></figure>
@@ -146,7 +151,8 @@ dialog .x{background:#0d0b0acc;border-radius:50%;width:52px;height:52px;font-siz
 <figure id="lacasuri"><button type="button" aria-label="View larger: Historic places of worship"><img src="/ghid/poze/lacasuri.webp" alt="Historic places of worship" width="540" height="1148" loading="lazy"></button><figcaption><h3>Historic places of worship</h3><p>Churches, monasteries and hermitages, from the oldest onwards.</p></figcaption></figure>
 <figure id="firul"><button type="button" aria-label="View larger: Your thread"><img src="/ghid/poze/firul.webp" alt="Your thread" width="540" height="1148" loading="lazy"></button><figcaption><h3>Your thread</h3><p>Every entry you open is a stitch. Here you see your whole way through the village.</p></figcaption></figure>
 <figure id="salvate"><button type="button" aria-label="View larger: Saved"><img src="/ghid/poze/salvate.webp" alt="Saved" width="540" height="1148" loading="lazy"></button><figcaption><h3>Saved</h3><p>The entries you marked with the heart. They are always here, even without internet.</p></figcaption></figure></div></div></section>
-<section id="jocuri" class="ton-ie"><div class="lat"><div class="cap"><h2>The games</h2><p>All of them are free, without ads, and work without internet.</p></div>
+<p class="urm"><a href="#jocuri">Next: The games ›</a></p></div>
+<div class="grup" data-grup="jocuri"><section id="jocuri" class="ton-ie"><div class="lat"><div class="cap"><h2>The games</h2><p>All of them are free, without ads, and work without internet.</p></div>
 <div class="rand"><figure id="jocuri"><button type="button" aria-label="View larger: Games"><img src="/ghid/poze/jocuri.webp" alt="Games" width="540" height="1148" loading="lazy"></button><figcaption><h3>Games</h3><p>Games for grown-ups come first, easy games below. The app remembers your stars and your score.</p></figcaption></figure>
 <figure id="roata"><button type="button" aria-label="View larger: Roata literelor"><img src="/ghid/poze/roata.webp" alt="Roata literelor" width="540" height="1148" loading="lazy"></button><figcaption><h3>Roata literelor</h3><p>Drag from letter to letter to fill the grid, and learn an old word at the end. This one is played in Romanian.</p></figcaption></figure>
 <figure id="diferente"><button type="button" aria-label="View larger: Spot the differences and Today’s picture"><img src="/ghid/poze/diferente.webp" alt="Spot the differences and Today’s picture" width="540" height="1148" loading="lazy"></button><figcaption><h3>Spot the differences and Today’s picture</h3><p>The original is on top, the copy below. You have three hints, and a new picture is waiting every day.</p></figcaption></figure>
@@ -164,7 +170,8 @@ dialog .x{background:#0d0b0acc;border-radius:50%;width:52px;height:52px;font-siz
 <figure id="vietatea"><button type="button" aria-label="View larger: Guess the creature"><img src="/ghid/poze/vietatea.webp" alt="Guess the creature" width="540" height="1148" loading="lazy"></button><figcaption><h3>Guess the creature</h3><p>The same game, with birds and animals drawn in old books.</p></figcaption></figure>
 <figure id="ghicitori"><button type="button" aria-label="View larger: Riddles from the elders"><img src="/ghid/poze/ghicitori.webp" alt="Riddles from the elders" width="540" height="1148" loading="lazy"></button><figcaption><h3>Riddles from the elders</h3><p>Real riddles, collected from people more than a hundred years ago.</p></figcaption></figure>
 <figure id="quiz"><button type="button" aria-label="View larger: Quiz"><img src="/ghid/poze/quiz.webp" alt="Quiz" width="540" height="1148" loading="lazy"></button><figcaption><h3>Quiz</h3><p>Questions from what you have read: dates, customs, beings.</p></figcaption></figure></div></div></section>
-<section id="teme" class="ton-noapte"><div class="lat"><div class="cap"><h2>Five themes</h2><p>The same entries, in five looks. Ie and Steluțe are free. Vatra, Satul and Constelație are bought once, separately or all three as a bundle. It is not a subscription.</p></div>
+<p class="urm"><a href="#teme">Next: Five themes ›</a></p></div>
+<div class="grup" data-grup="teme"><section id="teme" class="ton-noapte"><div class="lat"><div class="cap"><h2>Five themes</h2><p>The same entries, in five looks. Ie and Steluțe are free. Vatra, Satul and Constelație are bought once, separately or all three as a bundle. It is not a subscription.</p></div>
 <div class="rand unul"><figure id="alege"><button type="button" aria-label="View larger: Choose a theme"><img src="/ghid/poze/alege.webp" alt="Choose a theme" width="540" height="1148" loading="lazy"></button><figcaption><h3>Choose a theme</h3><p>The slider button, top right. Switch as often as you like: your saved entries and your thread stay in place.</p></figcaption></figure></div></div></section>
 <section id="stelute" class="ton-stelute"><div class="lat"><div class="cap"><h2>Steluțe<span class="fel">free</span></h2><p>The village is a sky of little stars with faces. They light up as you read.</p></div>
 <div class="rand"><figure id="st-cer"><button type="button" aria-label="View larger: The home sky"><img src="/ghid/poze/st-cer.webp" alt="The home sky" width="540" height="1148" loading="lazy"></button><figcaption><h3>The home sky</h3><p>Each star with a face is a branch. The bar at the top shows how many stars you have lit in the whole sky.</p></figcaption></figure>
@@ -195,7 +202,8 @@ dialog .x{background:#0d0b0acc;border-radius:50%;width:52px;height:52px;font-siz
 <figure id="co-stea"><button type="button" aria-label="View larger: A star"><img src="/ghid/poze/co-stea.webp" alt="A star" width="540" height="1148" loading="lazy"></button><figcaption><h3>A star</h3><p>Tap it to see which entry it is, and open it from here.</p></figcaption></figure>
 <figure id="co-fisa"><button type="button" aria-label="View larger: The entry"><img src="/ghid/poze/co-fisa.webp" alt="The entry" width="540" height="1148" loading="lazy"></button><figcaption><h3>The entry</h3><p>Easy to read against the night sky. When you return, its star stays lit.</p></figcaption></figure>
 <figure id="co-jocuri"><button type="button" aria-label="View larger: The games"><img src="/ghid/poze/co-jocuri.webp" alt="The games" width="540" height="1148" loading="lazy"></button><figcaption><h3>The games</h3><p>They too take on the theme you chose. The stars you earned stay the same.</p></figcaption></figure></div></div></section>
-<section id="telefon" class="ton-ie"><div class="lat"><div class="cap"><h2>For your phone</h2><p>Wallpapers, screensaver, weather, widgets and reminders.</p></div>
+<p class="urm"><a href="#telefon">Next: For your phone ›</a></p></div>
+<div class="grup" data-grup="telefon"><section id="telefon" class="ton-ie"><div class="lat"><div class="cap"><h2>For your phone</h2><p>Wallpapers, screensaver, weather, widgets and reminders.</p></div>
 <div class="rand"><figure id="fundaluri"><button type="button" aria-label="View larger: Wallpapers"><img src="/ghid/poze/fundaluri.webp" alt="Wallpapers" width="540" height="1148" loading="lazy"></button><figcaption><h3>Wallpapers</h3><p>Dozens of painted pictures, free, sized for your phone. The top is left clear for the clock.</p></figcaption></figure>
 <figure id="fundal-mare"><button type="button" aria-label="View larger: Full screen"><img src="/ghid/poze/fundal-mare.webp" alt="Full screen" width="540" height="1148" loading="lazy"></button><figcaption><h3>Full screen</h3><p>Swipe to see the next picture. Set it on the home screen, the lock screen or both.</p></figcaption></figure>
 <figure id="veghe"><button type="button" aria-label="View larger: The screensaver"><img src="/ghid/poze/veghe.webp" alt="The screensaver" width="540" height="1148" loading="lazy"></button><figcaption><h3>The screensaver</h3><p>While the phone is charging: the picture, the stitched clock and the next feast.</p></figcaption></figure>
@@ -213,21 +221,23 @@ dialog .x{background:#0d0b0acc;border-radius:50%;width:52px;height:52px;font-siz
 <figure id="arhiva-foto"><button type="button" aria-label="View larger: Photo archive"><img src="/ghid/poze/arhiva-foto.webp" alt="Photo archive" width="540" height="1148" loading="lazy"></button><figcaption><h3>Photo archive</h3><span class="nou">new in 0.8.0</span><p>The photographs in the entries, each with its author and licence.</p></figcaption></figure>
 <figure id="carti"><button type="button" aria-label="View larger: Izvod books"><img src="/ghid/poze/carti.webp" alt="Izvod books" width="540" height="1148" loading="lazy"></button><figcaption><h3>Izvod books</h3><p>Printed books, on Amazon, in English: a planner with the village feasts and activity books.</p></figcaption></figure>
 <figure id="despre"><button type="button" aria-label="View larger: About and sources"><img src="/ghid/poze/despre.webp" alt="About and sources" width="540" height="1148" loading="lazy"></button><figcaption><h3>About and sources</h3><p>Who makes Izvod, how to write to us and how the entries were checked. No ads and no account.</p></figcaption></figure></div></div></section>
+<p class="urm"><a href="#cuprins">‹ Contents</a></p></div>
 <section class="final"><div class="lat"><h2>The old village, on your phone</h2><p>Download Izvod and start with today’s feast.</p><a class="play" href="https://play.google.com/store/apps/details?id=ro.izvod.app&hl=en">Get it on Google Play</a></div></section></main>
-<footer><p>The screenshots were taken on a phone, in the app. The painted illustrations were made with the help of artificial intelligence and are labelled in the app.</p><p><a href="mailto:izvodapp@gmail.com">izvodapp@gmail.com</a> · <a href="/">Privacy policy</a></p></footer>
+<footer><p>More on this site: <a href="/aplicatie/">The app</a> · <a href="/sat/">The village</a> · <a href="/colorat/">Colouring pages</a> · <a href="/tiparit/">Printables</a></p><p>The screenshots were taken on a phone, in the app. The painted illustrations were made with the help of artificial intelligence and are labelled in the app.</p><p><a href="mailto:izvodapp@gmail.com">izvodapp@gmail.com</a> · <a href="/">Privacy policy</a></p></footer>
 <dialog id="mare" aria-label="View larger"><button type="button" class="x" aria-label="Close">×</button><button type="button" class="st" aria-label="Previous">‹</button><img alt=""><div><h3></h3><p></p></div><button type="button" class="dr" aria-label="Next">›</button></dialog>
 <script>
-const F=[...document.querySelectorAll('figure')],D=document.getElementById('mare');let n=0;
+const H=document.documentElement,X=[...document.querySelectorAll('figure')];let F=X;const D=document.getElementById('mare');let n=0;
 function arata(k){n=(k+F.length)%F.length;const f=F[n],i=D.querySelector('img');i.src=f.querySelector('img').src;i.alt=f.querySelector('img').alt;D.querySelector('h3').textContent=f.querySelector('h3').textContent;D.querySelector('p').textContent=f.querySelector('p').textContent}
-F.forEach((f,k)=>f.querySelector('button').onclick=()=>{arata(k);D.showModal()});
+X.forEach(f=>f.querySelector('button').onclick=()=>{arata(F.indexOf(f));D.showModal()});
 D.querySelector('.x').onclick=()=>D.close();D.querySelector('.st').onclick=()=>arata(n-1);D.querySelector('.dr').onclick=()=>arata(n+1);
 D.onclick=e=>{if(e.target===D)D.close()};
 D.onkeydown=e=>{if(e.key==='ArrowLeft')arata(n-1);if(e.key==='ArrowRight')arata(n+1)};
 let x0=0;D.ontouchstart=e=>x0=e.touches[0].clientX;D.ontouchend=e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>60)arata(n+(d<0?1:-1))};
 D.onclose=()=>F[n].scrollIntoView({block:'nearest',inline:'nearest'});
-const C=[...document.querySelectorAll('.cuprins a')];
-const O=new IntersectionObserver(v=>v.forEach(o=>{if(o.isIntersecting)C.forEach(a=>{const da=a.hash==='#'+o.target.id;a.classList.toggle('aici',da);if(da)a.parentNode.scrollTo({left:a.offsetLeft-a.parentNode.offsetLeft-24})})}),{rootMargin:'-20% 0px -75% 0px'});
-document.querySelectorAll('main section[id]').forEach(s=>O.observe(s));
+// Fiecare cartonaș își deschide partea lui; restul paginii stă ascuns
+function drum(){const t=document.getElementById(location.hash.slice(1)),g=t&&t.closest('.grup');if(D.open)D.close();document.querySelectorAll('.grup').forEach(e=>e.classList.toggle('deschis',e===g));H.classList.toggle('acasa',!g);
+if(g){F=[...g.querySelectorAll('figure')];if(t.id===g.dataset.grup)scrollTo({top:0,behavior:'instant'});else t.scrollIntoView({behavior:'instant'})}else if(t)t.scrollIntoView({behavior:'instant'})}
+addEventListener('hashchange',drum);drum();
 </script>
 <script data-goatcounter="https://izvod.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
