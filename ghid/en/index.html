@@ -26,6 +26,14 @@ a{color:inherit}
 .sus{position:sticky;top:0;z-index:6;display:flex;justify-content:space-between;align-items:center;gap:8px 24px;padding:10px 24px;background:var(--rosu2);color:var(--hartie);font-weight:600;font-size:16px}
 .sus .nume{font:700 30px/1 var(--fd);padding:4px 0}
 .sus nav{display:flex;flex-wrap:wrap;gap:2px 20px}
+.sus .parti{gap:2px 26px;margin:0 auto;font-size:17px}
+.meniu summary{list-style:none;cursor:pointer;font-weight:700;font-size:17px;padding:7px 18px;border:2px solid var(--hartie);border-radius:24px}
+.meniu summary::-webkit-details-marker{display:none}
+.meniu summary::after{content:'';display:inline-block;width:8px;height:8px;border:solid;border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg);margin-left:10px}
+.meniu[open] summary{background:var(--hartie);color:var(--rosu2)}.meniu[open] summary::after{transform:translateY(1px) rotate(225deg)}
+.sus .panou{position:absolute;top:100%;left:0;right:0;display:grid;grid-template-columns:repeat(6,auto);justify-content:center;gap:36px 52px;padding:36px 24px 44px;background:#fbf6ea;color:var(--ink);max-height:calc(100dvh - 60px);overflow:auto;box-shadow:0 18px 30px #0004}
+.panou div{max-width:210px}.panou a{display:block;font-weight:400;font-size:17px;line-height:1.3;padding:7px 0}
+.panou .cap-meniu{display:block;font:700 25px/1.1 var(--fd);color:var(--rosu2);padding:0 0 8px;font-variant-numeric:lining-nums}
 .sus a{text-decoration:none;padding:6px 0}.sus a:hover,.sus [aria-current]{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
 header{background:var(--rosu);color:var(--hartie);overflow:hidden}
 header .lat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:center;min-height:560px}
@@ -65,9 +73,7 @@ figure:target button{outline:4px solid var(--aur);outline-offset:4px}
 .carti b{display:block;font:700 34px/1.1 var(--fd);color:var(--rosu2);margin:22px 0 6px;font-variant-numeric:lining-nums}
 .carti a:hover b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
 .ce-nou{max-width:720px;margin:112px auto 0;text-align:center}.ce-nou h2{font-size:40px}.ce-nou p{font-size:20px;margin-top:14px}
-.inapoi{display:none}
-.js.acasa .grup,.js .grup:not(.deschis),.js.acasa .final,.js:not(.acasa) header,.js:not(.acasa) .inceput-pagina,.js:not(.acasa) .nume{display:none}
-.js:not(.acasa) .inapoi{display:block;font-size:19px;line-height:26px}
+.js.acasa .grup,.js .grup:not(.deschis),.js.acasa .final,.js:not(.acasa) header,.js:not(.acasa) .inceput-pagina{display:none}
 .urm{padding:72px 24px;text-align:center;background:#fbf6ea}
 .urm a{font:700 34px/1.2 var(--fd);color:var(--rosu2);font-variant-numeric:lining-nums;text-underline-offset:6px;text-decoration-thickness:2px}
 .final{background:var(--rosu);color:var(--hartie);text-align:center}.final p{font-size:20px;margin:10px 0 26px}
@@ -78,6 +84,17 @@ dialog img{height:min(92dvh,1148px);width:auto;border-radius:16px;display:block}
 dialog h3{font-size:36px}dialog p{font-size:20px;margin-top:10px}
 dialog button{border:0;background:none;color:inherit;font:400 60px/1 var(--fd);width:64px;height:64px;cursor:pointer;justify-self:center}
 dialog .x{position:absolute;top:10px;right:14px;font-size:46px}
+@media (max-width:1180px){
+.sus{flex-wrap:wrap}.sus .nume{margin-right:auto}
+.sus .parti{order:5;flex:0 0 100%;margin:0;justify-content:space-between}
+.sus .panou{grid-template-columns:repeat(3,minmax(0,210px))}
+section{scroll-margin-top:96px}figure{scroll-margin-top:130px}
+}
+@media (max-width:700px){
+.sus .parti{display:none}.sus{gap:8px 16px}.limbi{gap:2px 14px!important}
+.sus .panou{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 24px;padding:28px 24px 40px}
+section{scroll-margin-top:56px}figure{scroll-margin-top:90px}
+}
 @media (max-width:860px){
 header .lat{grid-template-columns:1fr;padding-top:44px;gap:24px;min-height:0}
 .evantai{height:320px;padding-top:0}.evantai img{width:150px;margin:44px -22px 0;border-radius:16px}
@@ -93,11 +110,11 @@ dialog .st,dialog .dr{grid-row:3;height:52px}
 dialog .x{background:#0d0b0acc;border-radius:50%;width:52px;height:52px;font-size:38px}
 }
 </style></head><body>
-<div class="sus"><a class="nume" href="/ghid/en/">Izvod</a><a class="inapoi" href="#cuprins">‹ Contents</a><nav aria-label="Language" class="limbi"><a href="/ghid/" hreflang="ro" lang="ro">RO</a><a href="/ghid/en/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ghid/fr/" hreflang="fr" lang="fr">FR</a></nav></div>
+<div class="sus"><a class="nume" href="/ghid/en/">Izvod</a><nav class="parti" aria-label="Contents"><a href="#inceput">Getting started</a><a href="#ramuri">The 13 branches</a><a href="#jocuri">The games</a><a href="#teme">Five themes</a><a href="#telefon">For your phone</a></nav><details class="meniu"><summary>Menu</summary><nav class="panou" aria-label="Menu"><div><a class="cap-meniu" href="#inceput">Getting started</a><a href="#inceput">First steps</a><a href="#azi">The Ie theme: the Today page</a><a href="#ziua-ta">Your day and the Babe</a><a href="#cauta">Search</a><a href="#fisa">An entry</a></div><div><a class="cap-meniu" href="#ramuri">The 13 branches</a><a href="#calendar">Village calendar</a><a href="#povesti">Stories and sayings from the elders</a><a href="#mitologie">Mythology and folktales</a><a href="#strai">Traditional dress</a><a href="#harta">Map</a></div><div><a class="cap-meniu" href="#jocuri">The games</a><a href="#roata">Roata literelor</a><a href="#diferente">Spot the differences and Today’s picture</a><a href="#coase">Stitch the ie</a><a href="#jocuri-usoare">Easy games</a></div><div><a class="cap-meniu" href="#teme">Five themes</a><a href="#stelute">Steluțe</a><a href="#vatra">Vatra</a><a href="#satul">Satul</a><a href="#constelatie">Constelație</a></div><div><a class="cap-meniu" href="#telefon">For your phone</a><a href="#surse">Books, sources and settings</a><a href="#fundaluri">Wallpapers</a><a href="#vremea">Village weather</a><a href="#widgeturi">Widgets</a></div><div><span class="cap-meniu">On this site</span><a href="/aplicatie/">The app</a><a href="/sat/">The village</a><a href="/colorat/">Colouring pages</a><a href="/tiparit/">Printables</a></div></nav></details><nav aria-label="Language" class="limbi"><a href="/ghid/" hreflang="ro" lang="ro">RO</a><a href="/ghid/en/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ghid/fr/" hreflang="fr" lang="fr">FR</a></nav></div>
 <header><div class="lat"><div><h1>Izvod, screen by screen</h1><p class="lead">Izvod is an app about the old Romanian village. Here is everything in it, shown and briefly explained: five themes, 13 branches, games, widgets and wallpapers.</p>
 <a class="play" href="https://play.google.com/store/apps/details?id=ro.izvod.app&hl=en">Get it on Google Play</a><p class="mici">Free · no ads · no account</p><p class="mici"><a href="https://youtu.be/GVFlgh6d-WE">Watch the video on YouTube (in Romanian)</a></p></div>
 <div class="evantai" aria-hidden="true"><img src="/ghid/poze/va-foc.webp" alt="" width="540" height="1148"><img src="/ghid/poze/azi.webp" alt="" width="540" height="1148"><img src="/ghid/poze/st-cer.webp" alt="" width="540" height="1148"></div></div></header>
-<main><section class="inceput-pagina" id="cuprins"><div class="lat"><nav class="carti" aria-label="Contents"><a href="#inceput"><img src="/ghid/poze/azi.webp" alt="" width="540" height="1148" style="object-position:50% 0"><span><b>First steps</b>The Today page, search and an entry</span></a><a href="#ramuri"><img src="/ghid/poze/poveste.webp" alt="" width="540" height="1148" style="object-position:50% 62%"><span><b>The 13 branches</b>Calendar, stories, dress, map and the rest</span></a><a href="#jocuri"><img src="/ghid/poze/gospodaria.webp" alt="" width="540" height="1148" style="object-position:50% 36%"><span><b>The games</b>Words, differences, stitching and riddles</span></a><a href="#teme"><img src="/ghid/poze/va-foc.webp" alt="" width="540" height="1148" style="object-position:50% 92%"><span><b>Five themes</b>Ie, Steluțe, Vatra, Satul and Constelație</span></a><a href="#telefon"><img src="/ghid/poze/veghe.webp" alt="" width="540" height="1148" style="object-position:50% 40%"><span><b>For your phone</b>Wallpapers, weather, widgets and settings</span></a></nav>
+<main><section class="inceput-pagina" id="cuprins"><div class="lat"><nav class="carti" aria-label="Contents"><a href="#inceput"><img src="/ghid/poze/azi.webp" alt="" width="540" height="1148" style="object-position:50% 0"><span><b>Getting started</b>The Today page, search and an entry</span></a><a href="#ramuri"><img src="/ghid/poze/poveste.webp" alt="" width="540" height="1148" style="object-position:50% 62%"><span><b>The 13 branches</b>Calendar, stories, dress, map and the rest</span></a><a href="#jocuri"><img src="/ghid/poze/gospodaria.webp" alt="" width="540" height="1148" style="object-position:50% 36%"><span><b>The games</b>Words, differences, stitching and riddles</span></a><a href="#teme"><img src="/ghid/poze/va-foc.webp" alt="" width="540" height="1148" style="object-position:50% 92%"><span><b>Five themes</b>Ie, Steluțe, Vatra, Satul and Constelație</span></a><a href="#telefon"><img src="/ghid/poze/veghe.webp" alt="" width="540" height="1148" style="object-position:50% 40%"><span><b>For your phone</b>Wallpapers, weather, widgets and settings</span></a></nav>
 <div class="ce-nou"><h2>What’s new</h2><p>Version 0.8.0 brings a library, a herbarium, archives of motifs and photographs, and four new games.</p><p>The screenshots are in Romanian. The app itself is also fully available in English and French.</p></div></div></section>
 <div class="grup" data-grup="inceput"><section id="inceput" class="ton-ie"><div class="lat"><div class="cap"><h2>First steps</h2><p>Three short steps and you are in the village.</p></div>
 <div class="rand"><figure id="limba"><button type="button" aria-label="View larger: Choose a language"><img src="/ghid/poze/limba.webp" alt="Choose a language" width="540" height="1148" loading="lazy"></button><figcaption><h3>Choose a language</h3><p>Romanian, English or French. You can change it any time in the settings.</p></figcaption></figure>
@@ -235,7 +252,8 @@ D.onkeydown=e=>{if(e.key==='ArrowLeft')arata(n-1);if(e.key==='ArrowRight')arata(
 let x0=0;D.ontouchstart=e=>x0=e.touches[0].clientX;D.ontouchend=e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>60)arata(n+(d<0?1:-1))};
 D.onclose=()=>F[n].scrollIntoView({block:'nearest',inline:'nearest'});
 // Fiecare cartonaș își deschide partea lui; restul paginii stă ascuns
-function drum(){const t=document.getElementById(location.hash.slice(1)),g=t&&t.closest('.grup');if(D.open)D.close();document.querySelectorAll('.grup').forEach(e=>e.classList.toggle('deschis',e===g));H.classList.toggle('acasa',!g);
+const M=document.querySelector('.meniu');addEventListener('click',e=>{if(M.open&&(!M.contains(e.target)||e.target.closest('.panou a')))M.open=false});addEventListener('keydown',e=>{if(e.key==='Escape'&&M.open){M.open=false;M.firstElementChild.focus()}});
+function drum(){const t=document.getElementById(location.hash.slice(1)),g=t&&t.closest('.grup');if(D.open)D.close();document.querySelectorAll('.grup').forEach(e=>e.classList.toggle('deschis',e===g));H.classList.toggle('acasa',!g);M.open=false;document.querySelectorAll('.parti a').forEach(a=>g&&a.hash==='#'+g.dataset.grup?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
 if(g){F=[...g.querySelectorAll('figure')];if(t.id===g.dataset.grup)scrollTo({top:0,behavior:'instant'});else t.scrollIntoView({behavior:'instant'})}else if(t)t.scrollIntoView({behavior:'instant'})}
 addEventListener('hashchange',drum);drum();
 </script>
